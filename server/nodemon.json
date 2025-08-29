@@ -1,0 +1,6 @@
+{
+  "exec": "clear && date && npm run build && echo 'Starting bundle...' && node --env-file=./.env --enable-source-maps ./dist/bundle.js",
+  "ext": "*",
+  "watch": ["./src", "./tsconfig.json", "./build-scripts/build.mjs", "./.env"],
+  "verbose": true
+}

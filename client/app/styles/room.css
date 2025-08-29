@@ -1,0 +1,45 @@
+main {
+  display: flex;
+  flex-direction: row;
+
+  width: 100vw;
+  height: 100vh;
+}
+
+.room-management {
+  width: 300px;
+
+  background-color: var(--background-2);
+}
+
+.chat-room {
+  display: flex;
+  flex-direction: column;
+
+  flex-grow: 1;
+
+  background-color: var(--background-1);
+}
+
+.chat-room > ul {
+  flex-grow: 1;
+}
+
+.memo-form {
+  display: flex;
+  flex-direction: row;
+}
+
+.memo-form > input[type='text'] {
+  flex-grow: 1;
+}
+
+.user-list {
+  width: 300px;
+
+  background-color: var(--background-2);
+}
+
+.monospaced {
+  font-family: 'Courier New', Courier, monospace;
+}

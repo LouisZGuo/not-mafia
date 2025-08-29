@@ -1,0 +1,23 @@
+{
+  "type": "commonjs",
+  "main": "./src/main.ts",
+  "scripts": {
+    "build": "node ./build-scripts/build.mjs",
+    "debug": "tsx --env-file=./.env inspect --inspect-brk ./src/main.ts",
+    "dev": "nodemon"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/ws": "^8.18.1",
+    "esbuild": "^0.25.5",
+    "nodemon": "^3.1.10",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "@not-mafia/common": "file:../common",
+    "@sinclair/typebox": "^0.34.38",
+    "express": "^5.1.0",
+    "ws": "^8.18.3"
+  }
+}

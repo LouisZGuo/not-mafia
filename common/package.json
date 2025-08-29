@@ -1,0 +1,27 @@
+{
+  "name": "@not-mafia/common",
+  "version": "0.0.1",
+  "description": "Common library for the not-mafia server and client",
+  "author": "Louis Guo",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.18.1",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "uuid": "^11.1.0",
+    "ws": "^8.18.3"
+  },
+  "peerDependencies": {
+    "@sinclair/typebox": "^0.34.38"
+  },
+  "main": "./dist/index.js",
+  "exports": {
+    "./room": "./dist/room/index.js",
+    "./socket": "./dist/socket/index.js",
+    "./typebox": "./dist/typebox/index.js"
+  }
+}

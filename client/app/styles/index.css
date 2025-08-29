@@ -1,0 +1,56 @@
+main {
+  display: flex;
+
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+
+  height: 100vh;
+  width: 100vw;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  
+  margin: 0 1ch;
+  
+  height: 20ch;
+
+  font-size: 1.2em;
+  min-width: 0;
+}
+
+form > label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1ch
+}
+
+form > label > span {
+  flex: 0 0 auto;
+
+  width: 10ch;
+}
+
+input[type='text'] {
+  flex: 0 1 auto;
+
+  height: 2em;
+  max-width: 16ch;
+  min-width: 12ch;
+
+  padding: 0 0.5ch;
+  border: 0px solid transparent;
+
+  transition: border 0.1s ease-out, padding 0.1s ease-out;
+}
+input[type='text'].valid {
+  border: 2px solid limegreen;
+}
+input[type='text'].invalid {
+  border: 2px solid red;
+}
